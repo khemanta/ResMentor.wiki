@@ -1,0 +1,3 @@
+Welcome to the ResMentor wiki!
+
+This is github repo for standardized professional and academic resume/CV templates as well academic dessertation and thesis/conference presentation templates for the students, alumni, academician of IIT Guwahati written in a most powerful and elegant language for text processing invented by Stanford University Emeritus Prof. Donald Knuth. The language called TeX, usage Metafont and other typesetting enhancements primarily based on \TeX, \LaTeX, \LaTeX2e and "\LaTeX3e" The template was created in good faith.
